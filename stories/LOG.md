@@ -30,3 +30,13 @@ Each line: date posted | slot | theme | topic. The weekly story task reads this 
 2026-11-19 | Thu 16:15 | consultation | What happens in a free consultation? (3 steps)
 2026-11-20 | Fri 12:15 | question | If f(x) = 3x − 5, what is f(4) − f(2)? (SAT/ACT functions)
 2026-11-20 | Fri 16:15 | answer | 6; trap 2 from subtracting the inputs
+2026-11-23 | Mon 12:15 | question | What is 2/3 + 1/4? (fractions, common denominators)
+2026-11-23 | Mon 16:15 | answer | 11/12; trap 3/7 from adding tops and bottoms
+2026-11-24 | Tue 12:15 | study-tip | Short daily sessions beat cramming (20–30 min/day, mix topics, quiz yourself)
+2026-11-24 | Tue 16:15 | resource | Free Algebra Essentials cheat sheet
+2026-11-25 | Wed 12:15 | espanol | Bilingual geometry vocab: area, perimeter, angle, triangle, right angle
+2026-11-25 | Wed 16:15 | blog | ¿Qué es el SAT y el ACT? Guía para padres en Ohio
+2026-11-26 | Thu 12:15 | about | Happy Thanksgiving from our family (family-owned, Odelin math / Brandon sciences)
+2026-11-26 | Thu 16:15 | consultation | Get a head start on January: free 30-minute consultation
+2026-11-27 | Fri 12:15 | question | Car travels 150 km in 2.5 h, average speed? (physics)
+2026-11-27 | Fri 16:15 | answer | 60 km/h; trap 375 from multiplying
