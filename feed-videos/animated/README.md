@@ -18,3 +18,15 @@ Episode 001 (competitive inhibition, lock and keys) is the model: `ep001-competi
 `setup.sh` installs Cairo + Kokoro ONNX (prints "ANIMATED setup OK"). In an episode folder:
 `script.py` (beats) → `python3 voice.py` → `python3 anim.py stills` (contact sheet; Read it) → `python3 anim.py render` (one MP4 per beat) → `python3 mix.py` → concat with `list.txt` and add `mix.wav`.
 New episodes copy ep001's helpers (primitives, captions, timeline, render, mix) and write new scene functions.
+
+## Nov 23, 2026 upgrades
+Approved by Brandon Nov 23, 2026; these replace the older "50–65 s", "captions high on screen (y≈470)" and "end card CTA rotates" lines above. Episode 002 (ep002-limiting-reagent) is the model for the new look.
+- Formats rotate, never the same twice in a row: A Parable, B Mistake-first, C Quiz/pause-and-try (subjects still rotate bio → chem → math → physics).
+- Length 30–60 s by default (~140 words max); up to 62 s only for a Parable with a real escalation and twist.
+- Hook: one line done by ~3 s, motion on frame 0; spoken line + on-screen text + first picture make one clear promise a stranger understands in 3 s. No logo, greeting or follow ask.
+- Re-hook every 8–10 s, a visual change every 3–5 s, twist at ~60–70%.
+- Captions: word-by-word, 1–3 words, big heavy Inter, lower-middle third (baseline ~y 1330), x 90–900, nothing below y 1500, at most 1–2 gold emphasis words.
+- One CTA chosen by goal (save / send / comment with a specific question). Free cheat sheets / consultation go in the platform captions, never on the end card. No "follow for more", "like for Part 2", "follow to unlock".
+- Different wording per platform: search-phrased YouTube title/description, TikTok search words + comment question, Instagram/Facebook send or save line.
+- Quality bar: gradient backgrounds with vignette, grain and parallax depth; shaded characters with highlights, contact shadows, tinted outlines, blinking eyes; eased/overshoot motion, squash and stretch, camera push-in, zoom on re-hooks; quick transitions; CRF 18 medium render.
+- LOG.md columns from ep002 on: format, hook line, CTA goal, CTA line, length.
