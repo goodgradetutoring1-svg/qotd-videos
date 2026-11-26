@@ -30,3 +30,8 @@ Approved by Brandon Nov 23, 2026; these replace the older "50–65 s", "captions
 - Different wording per platform: search-phrased YouTube title/description, TikTok search words + comment question, Instagram/Facebook send or save line.
 - Quality bar: gradient backgrounds with vignette, grain and parallax depth; shaded characters with highlights, contact shadows, tinted outlines, blinking eyes; eased/overshoot motion, squash and stretch, camera push-in, zoom on re-hooks; quick transitions; CRF 18 medium render.
 - LOG.md columns from ep002 on: format, hook line, CTA goal, CTA line, length.
+
+## Nov 25, 2026: daily, concepts not math, no comment asks
+Daily at 8 PM from Nov 26, 2026. Conceptual science (why/how it works), not math or calculations; subjects rotate biology, chemistry, physics. Never ask viewers to comment. CTA is SAVE or SEND only. (Brandon, Nov 25, 2026)
+These replace the "biology → chemistry → math → physics" rotation and the "comment" CTA option in the sections above. Episode 003 (ep003-newtons-third-law) is the model for Format C (quiz with visible countdown).
+Note: final MP4s are encoded at CRF 21 for the upload copy when CRF 18 would exceed GitHub's 100 MB file limit (film grain makes files large).
