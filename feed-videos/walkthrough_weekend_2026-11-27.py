@@ -3,7 +3,7 @@ question already on the board at frame 0, calm narration, one handwritten line a
 result in teal, answer boxed, a small footnote, bottom subtitles, 'Try 10 free questions' end card.
 python3 walkthrough_weekend.py <sat|sun> [--preview|--nomusic]"""
 import sys, os
-sys.path.insert(0, '/home/claude/fmt')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) if False else '/home/claude/fmt')
 from gg_engine import *
 
 MALE = dict(voice='am_michael+am_fenrir@.55', speed=.93, lead=.12, subs=True, sub_y=1640, style='whiteboard')
