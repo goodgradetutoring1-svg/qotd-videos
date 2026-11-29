@@ -40,3 +40,13 @@ Each line: date posted | slot | theme | topic. The weekly story task reads this 
 2026-11-26 | Thu 16:15 | consultation | Get a head start on January: free 30-minute consultation
 2026-11-27 | Fri 12:15 | question | Car travels 150 km in 2.5 h, average speed? (physics)
 2026-11-27 | Fri 16:15 | answer | 60 km/h; trap 375 from multiplying
+2026-11-30 | Mon 12:15 | question | Which is greatest: 0.58, 0.6, 0.508, 0.06? (elementary decimals)
+2026-11-30 | Mon 16:15 | answer | 0.6; trap 0.58 from "more digits = bigger"
+2026-12-01 | Tue 12:15 | test-tip | Reread the last line: x or 2x, minutes or hours, part or total
+2026-12-01 | Tue 16:15 | practice-hub | Practice Hub free demo: 10 free SAT Math questions, no account/card
+2026-12-02 | Wed 12:15 | espanol | Bilingual vocab: fraction, numerator, denominator, decimal point, percent
+2026-12-02 | Wed 16:15 | blog | ¿Qué es la FAFSA? Guía en español para padres
+2026-12-03 | Thu 12:15 | about | Who we help: K–12, college, adult learners; math + science; English/Spanish; online from Ohio
+2026-12-03 | Thu 16:15 | consultation | Finals are coming: free 30-minute consultation (book online or text)
+2026-12-04 | Fri 12:15 | question | If 3x + 2 = 17, what is 6x + 4? (SAT-style algebra)
+2026-12-04 | Fri 16:15 | answer | 34 = 2 × 17; trap 5 (that's x, not 6x + 4)
