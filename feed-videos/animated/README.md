@@ -35,3 +35,7 @@ Approved by Brandon Nov 23, 2026; these replace the older "50–65 s", "captions
 Daily at 8 PM from Nov 26, 2026. Conceptual science (why/how it works), not math or calculations; subjects rotate biology, chemistry, physics. Never ask viewers to comment. CTA is SAVE or SEND only. (Brandon, Nov 25, 2026)
 These replace the "biology → chemistry → math → physics" rotation and the "comment" CTA option in the sections above. Episode 003 (ep003-newtons-third-law) is the model for Format C (quiz with visible countdown).
 Note: final MP4s are encoded at CRF 21 for the upload copy when CRF 18 would exceed GitHub's 100 MB file limit (film grain makes files large).
+
+## Nov 29, 2026: Practice Hub
+Every episode promotes the Practice Hub free demo (10 free questions in the matching subject, goodgradetutoring.com/practice-hub/try-free/) instead of the cheat sheets. Spoken CTA stays SAVE or SEND; the end card adds one smaller unspoken line '10 free <subject> questions → link in bio'; captions carry the Hub line. (Brandon, Nov 29, 2026)
+These replace the "Free cheat sheets / consultation go in the platform captions" line above. LOG.md lines end with "| hub: <topic>". Episode 007 (ep007-where-wood-comes-from) is the first with the end-card Hub line.
