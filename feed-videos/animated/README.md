@@ -43,3 +43,19 @@ These replace the "Free cheat sheets / consultation go in the platform captions"
 ## Nov 30, 2026: easy-to-follow scripts, early answer, second hook
 Narration 110–130 words, no sentence over 15 words (checked with Python). One idea only: no side facts in the narration. One main character, no new people mid-video, use names instead of ambiguous he/she/it, plain spoken grammar. Answer the hook by about 12–15 s (viewers average only 12–17 s), then a second hook line ('But here's the part your teacher will test you on...') with a visual change, then the why, diagram, exam rule, callback, CTA. Replaces 'twist at 60–70%'. (Brandon, Nov 30, 2026)
 Episode 008 (ep008-why-ice-floats) is the first built this way. Final cut (Dec 1, 2026, after Brandon feedback): 109 words, 45.5 s, answer at ~10.9 s; v1 (speed .93 with "..." chunk pauses, 55 s) felt slow and v2 (speed 1.10, 44 s) too fast. Its voice.py (v2: whole-sentence synthesis at .92, small speed variation, natural gaps) and mix.py (warm EQ + light room) aim to sound less robotic.
+
+## Dec 1, 2026: natural pace, 90–110 words, returning characters
+Brandon approved, Dec 1, 2026 (after watching ep008: v1 at 55 s "so slow", v2 at 44 s with speed 1.10 "too fast", v3 "a lot better"):
+- Pace: middle speed. Copy ep008's voice.py (each sentence read whole, speed .92 with ±3% per sentence, 0.30–0.38 s breaths between sentences) and mix.py (warm EQ + light room). anim.py timeline tail .28 s per beat. Aim for about 165–175 spoken words per minute and 40–48 s total. Replaces "speed .93" with "..." chunk pauses.
+- Narration 90–110 words (replaces 110–130); no sentence over 15 words; checked with Python.
+- Sound like a tutor talking, not a robot: contractions, commas instead of "...", varied sentence lengths, no list-like lines.
+- Answer the hook by about 11–13 s; second hook right after.
+- Returning characters are welcome when they fit the topic (replaces "invent a new character each episode, no recurring mascot"). Still one main character per video, no new people mid-video. Make a new character only when none in the roster fits, and add it to the roster.
+
+### Character roster (reuse when the topic fits)
+- Frost: chunky translucent ice cube, blue outline, glints (ep008, `ice_cube()` in ep008 anim.py). Water, ice, phases, density, hydrogen bonding, freezing/melting.
+- Ruby: red blood cell (ep004). Blood, osmosis, cells, oxygen transport, A&P.
+- Hex: catalyst character (ep005). Reactions, kinetics, enzymes.
+- Pip: molecule that rolls over the energy hill (ep005). Reactions, energy.
+- Twig: tree that grows from a seed (ep007, `tree()` in ep007 anim.py). Plants, photosynthesis, ecology.
+- Beam: ray of sunlight carrying every color (ep006). Light, color, optics.
