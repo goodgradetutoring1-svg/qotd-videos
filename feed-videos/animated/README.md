@@ -39,3 +39,7 @@ Note: final MP4s are encoded at CRF 21 for the upload copy when CRF 18 would exc
 ## Nov 29, 2026: Practice Hub
 Every episode promotes the Practice Hub free demo (10 free questions in the matching subject, goodgradetutoring.com/practice-hub/try-free/) instead of the cheat sheets. Spoken CTA stays SAVE or SEND; the end card adds one smaller unspoken line '10 free <subject> questions → link in bio'; captions carry the Hub line. (Brandon, Nov 29, 2026)
 These replace the "Free cheat sheets / consultation go in the platform captions" line above. LOG.md lines end with "| hub: <topic>". Episode 007 (ep007-where-wood-comes-from) is the first with the end-card Hub line.
+
+## Nov 30, 2026: easy-to-follow scripts, early answer, second hook
+Narration 110–130 words, no sentence over 15 words (checked with Python). One idea only: no side facts in the narration. One main character, no new people mid-video, use names instead of ambiguous he/she/it, plain spoken grammar. Answer the hook by about 12–15 s (viewers average only 12–17 s), then a second hook line ('But here's the part your teacher will test you on...') with a visual change, then the why, diagram, exam rule, callback, CTA. Replaces 'twist at 60–70%'. (Brandon, Nov 30, 2026)
+Episode 008 (ep008-why-ice-floats) is the first built this way (123 words, answer at ~13.8 s, second hook at 16.8 s).
