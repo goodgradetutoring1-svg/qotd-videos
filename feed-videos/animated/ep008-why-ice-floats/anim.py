@@ -426,7 +426,7 @@ def sc_hook(c, u, D, b, T):
     label(c, 'most solids SINK', 540, 505, (0.80, 0.85, 1.0), seg(u, ts - .25, ts + .1), 40)
 
 def sc_myth(c, u, D, b, T):
-    tf, tt, tb = wt(b, 'frost'), wt(b, 'theory'), wt(b, 'bubbles')
+    tf, tt, tb = wt(b, 'frost'), wt(b, 'thinks'), wt(b, 'bubbles')
     k = back(seg(u, 0, .45), 1.5)
     land = seg(u, .1, .45); sq = 1 - .12 * math.sin(math.pi * seg(u, .35, .6))
     y = lerp(560, 930, eout(land))
@@ -448,8 +448,8 @@ def sc_fail(c, u, D, b, T):
             ph = clamp(kb * 1.4 - i * .05)
             x = 540 + bx * 190 + (bx * 300) * ph; yy = float_y(T) + by * 176 - 260 * eout(ph)
             c.set_source_rgba(1, 1, 1, .8 * (1 - ph)); c.set_line_width(3); c.arc(x, yy, br * (1 + ph), 0, 2 * math.pi); c.stroke()
-    label(c, 'crystal clear ice', 540, 300, SKYBLUE, seg(u, tcl - .3, tcl + .1) * (1 - seg(u, tst - .4, tst - .1)), 40)
-    label(c, 'NO bubbles', 540, 380, CREAM, seg(u, tno - .3, tno + .1) * (1 - seg(u, tst - .4, tst - .1)), 40)
+    label(c, 'clear ice', 540, 300, SKYBLUE, seg(u, tcl - .3, tcl + .1) * (1 - seg(u, tst - .4, tst - .1)), 40)
+    label(c, 'ZERO bubbles', 540, 380, CREAM, seg(u, tno - .3, tno + .1) * (1 - seg(u, tst - .4, tst - .1)), 40)
     kx = seg(u, tst - .3, tst + .1)
     if kx > 0:
         card(c, 270, 250, 540, 120, kx, mix(CARD, RED, .2), RED)
@@ -576,8 +576,8 @@ def sc_rule(c, u, D, b, T):
     card(c, 90, 350, 900, 790, clamp(k * 1.5), CARD, GOLD)
     pill(c, 'EXAM RULE', W / 2, 350, 38, GOLD, INK, clamp(k * 1.5))
     rows = [('Hydrogen bonds', 'lock ice into open rings', wt(b, 'hydrogen'), 0),
-            ('Solid water', 'less dense: 0.92 g/cm³', wt(b, 'solid'), 1),
-            ('Liquid water', 'packed closer: 1.00 g/cm³', wt(b, 'liquid'), 2)]
+            ('Solid water', 'less dense: 0.92 g/cm³', wt(b, 'ice'), 1),
+            ('Liquid water', 'packed closer: 1.00 g/cm³', wt(b, 'water'), 2)]
     for i, (n, s, t_, kind) in enumerate(rows):
         a = seg(u, t_ - .35, t_ + .05); y = 560 + i * 225; x0 = -40 * (1 - eout(a))
         if a <= 0: continue
@@ -640,10 +640,10 @@ def sc_cta(c, u, D, b, T):
 
 SCENES = {'hook': sc_hook, 'myth': sc_myth, 'fail': sc_fail, 'answer': sc_answer, 'hook2': sc_hook2, 'liquid': sc_liquid,
           'freeze': sc_freeze, 'space': sc_space, 'title': sc_title, 'rule': sc_rule, 'callback': sc_callback, 'cta': sc_cta}
-EXTRA = {'hook': 0, 'myth': 0, 'fail': .05, 'answer': .2, 'hook2': .05, 'liquid': 0, 'freeze': .2, 'space': .1, 'title': .55, 'rule': .15, 'callback': .1, 'cta': 1.0}
+EXTRA = {'hook': .05, 'myth': .05, 'fail': .1, 'answer': .3, 'hook2': .1, 'liquid': .1, 'freeze': .3, 'space': .2, 'title': .7, 'rule': .25, 'callback': .2, 'cta': 1.1}
 NOCAP = {'title', 'cta'}
 LEAD = {'hook': 0.0}
-_LEAD_DEFAULT = .06
+_LEAD_DEFAULT = .08
 GLOW = {'hook': SKYBLUE, 'myth': GOLD, 'fail': RED, 'answer': GOLD, 'hook2': GOLD, 'liquid': SKYBLUE, 'freeze': ICE, 'space': GOLD, 'title': SKYBLUE,
         'rule': GOLD, 'callback': ICE, 'cta': SKYBLUE}
 REHOOK = {'myth': 0.0, 'fail': 0.0, 'answer': 0.0, 'hook2': 0.0, 'liquid': 0.0, 'freeze': 0.0, 'space': 0.0, 'title': 0.0, 'rule': 0.0, 'callback': 0.0}
@@ -800,7 +800,7 @@ def timeline():
     t = 0; out = []
     for b in vj:
         lead = LEAD.get(b['id'], _LEAD_DEFAULT)
-        D = round((lead + b['dur'] + .12 + EXTRA.get(b['id'], 0)) * FPS) / FPS
+        D = round((lead + b['dur'] + .28 + EXTRA.get(b['id'], 0)) * FPS) / FPS
         out.append(dict(b, t0=t, D=D, lead=lead)); t += D
     return out
 

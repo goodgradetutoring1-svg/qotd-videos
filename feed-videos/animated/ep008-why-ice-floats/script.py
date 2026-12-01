@@ -5,16 +5,16 @@
 # Clear, bubble-free ice still floats: the cause is the open H-bonded lattice, not trapped air. Most substances' solids are denser
 # than their liquids and sink. Lakes freeze from the top down because floating ice stays on the surface.
 BEATS = [
-    ("hook",     "Why does ice float... when most solids sink?"),
-    ("myth",     "Frost the ice cube has a theory. Tiny air bubbles hold him up."),
-    ("fail",     "But crystal clear ice... with no bubbles at all... still floats."),
+    ("hook",     "Why does ice float, when most solids sink?"),
+    ("myth",     "Frost the ice cube thinks it's air bubbles holding him up."),
+    ("fail",     "But clear ice, with zero bubbles, still floats."),
     ("answer",   "The real reason? Ice is less dense than liquid water."),
-    ("hook2",    "But here's the part your teacher will test you on... why is ice less dense?"),
-    ("liquid",   "Zoom inside liquid water. The molecules tumble around and squeeze in close."),
-    ("freeze",   "When water freezes, hydrogen bonds lock the molecules into rings of six."),
-    ("space",    "Those rings leave open space. Same molecules... more room."),
+    ("hook2",    "Here's the part your teacher will test you on. Why?"),
+    ("liquid",   "In liquid water, the molecules tumble around and squeeze in close."),
+    ("freeze",   "When water freezes, hydrogen bonds lock them into rings of six."),
+    ("space",    "Those rings leave open space. Same molecules, more room."),
     ("title",    "That's hydrogen bonding."),
-    ("rule",     "For your exam... hydrogen bonds make solid water less dense than liquid water."),
-    ("callback", "So Frost floats... and lakes freeze from the top down."),
+    ("rule",     "For your exam: hydrogen bonds make ice less dense than water."),
+    ("callback", "So Frost floats, and lakes freeze from the top down."),
     ("cta",      "Save this for your next chem exam."),
 ]

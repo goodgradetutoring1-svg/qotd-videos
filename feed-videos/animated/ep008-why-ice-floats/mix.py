@@ -12,7 +12,7 @@ for b in tl:
     a, sr = sf.read(f"v_{b['id']}.wav", dtype='float32'); put(vt, resample(a, sr), b['t0'] + b['lead'])
 pcm = (np.clip(vt, -1, 1) * 32767).astype(np.int16).tobytes()
 r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af',
-                    'highpass=f=70,equalizer=f=200:t=q:w=1:g=2,acompressor=threshold=-22dB:ratio=2:attack=15:release=250',
+                    'highpass=f=70,equalizer=f=180:t=q:w=1:g=2.5,equalizer=f=6500:t=q:w=1.5:g=-2,acompressor=threshold=-22dB:ratio=2:attack=15:release=250,aecho=0.85:0.9:23|41:0.10|0.06',
                     '-f', 's16le', '-'], input=pcm, capture_output=True).stdout
 o = np.frombuffer(r, np.int16).astype(np.float32) / 32768; vt = np.zeros(N, np.float32); vt[:min(N, len(o))] = o[:N]
 mu = np.zeros(N, np.float32); bed = music.lofi_rhodes(TOTAL + .1); mu[:min(N, len(bed))] = bed[:N]
@@ -31,7 +31,7 @@ wt = lambda bid, w, n=0: anim.wt(B[bid], w, n)
 x = T(.05); tick = (np.sin(2 * np.pi * 1800 * x) * np.exp(-x / .012) * .12).astype(np.float32)
 P = lambda bid, w, snd=None, d=0., n=0: put(sfx, snd if snd is not None else pop, at(bid, wt(bid, w, n) + d))
 put(sfx, whoosh, at('hook', 0)); put(sfx, pop, at('hook', .15)); put(sfx, thud, at('hook', 1.0)); P('hook', 'ice', chime); P('hook', 'solids')
-put(sfx, whoosh, at('myth', 0)); put(sfx, thud, at('myth', .42)); P('myth', 'frost'); P('myth', 'theory'); P('myth', 'bubbles')
+put(sfx, whoosh, at('myth', 0)); put(sfx, thud, at('myth', .42)); P('myth', 'frost'); P('myth', 'thinks'); P('myth', 'bubbles')
 put(sfx, whoosh, at('fail', 0)); P('fail', 'clear'); P('fail', 'bubbles'); P('fail', 'floats', buzz, -.3); P('fail', 'floats')
 put(sfx, whoosh, at('answer', 0)); P('answer', 'real'); P('answer', 'ice'); P('answer', 'less', whoosh, -.1); P('answer', 'dense', chime)
 put(sfx, whoosh, at('hook2', 0)); put(sfx, pop, at('hook2', .2)); P('hook2', 'test', whoosh, -.2); P('hook2', 'test'); P('hook2', 'why', chime)
@@ -40,7 +40,7 @@ put(sfx, whoosh, at('freeze', 0)); P('freeze', 'freezes', whoosh, -.1); P('freez
 put(sfx, whoosh, at('space', 0)); P('space', 'open'); P('space', 'same'); P('space', 'more', whoosh, -.1); P('space', 'room', chime)
 put(sfx, whoosh, at('title', 0)); put(sfx, chime, at('title', .2))
 put(sfx, whoosh, at('rule', 0))
-for w in ('hydrogen', 'solid', 'liquid'): P('rule', w)
+for w in ('hydrogen', 'ice', 'water'): P('rule', w)
 put(sfx, whoosh, at('callback', 0)); P('callback', 'floats'); P('callback', 'lakes', whoosh); P('callback', 'top', chime)
 put(sfx, whoosh, at('cta', 0)); put(sfx, chime, at('cta', .1))
 mixd = vt + mu + sfx; fo = int(1.2 * SR); mixd[-fo:] *= np.linspace(1, 0, fo); mixd = mixd / np.abs(mixd).max() * .89
