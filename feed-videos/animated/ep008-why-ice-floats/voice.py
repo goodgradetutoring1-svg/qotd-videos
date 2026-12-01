@@ -5,7 +5,7 @@ from script import BEATS
 
 K = Kokoro('/home/claude/kk/kokoro-v1.0.onnx', '/home/claude/kk/voices-v1.0.bin')
 VOICE = K.get_voice_style('am_michael') * .55 + K.get_voice_style('am_fenrir') * .45   # approved male blend
-SPEED = .93
+SPEED = 1.10
 rng = random.Random(5)
 
 out = []
@@ -24,7 +24,7 @@ for bid, text in BEATS:
             words.append((w, t + L * acc / tot, t + L * (acc + x) / tot)); acc += x
         parts.append(a); t += L
         if i < len(chunks) - 1:
-            g = .22 + rng.uniform(0, .08); parts.append(np.zeros(int(g * SR), np.float32)); t += g
+            g = .07 + rng.uniform(0, .04); parts.append(np.zeros(int(g * SR), np.float32)); t += g
     a = np.concatenate(parts)
     sf.write(f'v_{bid}.wav', a, SR)
     out.append({'id': bid, 'text': text, 'dur': len(a) / SR, 'words': words, 'sr': SR})

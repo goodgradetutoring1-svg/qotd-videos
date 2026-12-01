@@ -640,9 +640,10 @@ def sc_cta(c, u, D, b, T):
 
 SCENES = {'hook': sc_hook, 'myth': sc_myth, 'fail': sc_fail, 'answer': sc_answer, 'hook2': sc_hook2, 'liquid': sc_liquid,
           'freeze': sc_freeze, 'space': sc_space, 'title': sc_title, 'rule': sc_rule, 'callback': sc_callback, 'cta': sc_cta}
-EXTRA = {'hook': .1, 'myth': .1, 'fail': .25, 'answer': .4, 'hook2': .2, 'liquid': .2, 'freeze': .5, 'space': .3, 'title': 1.0, 'rule': .3, 'callback': .3, 'cta': 1.2}
+EXTRA = {'hook': 0, 'myth': 0, 'fail': .05, 'answer': .2, 'hook2': .05, 'liquid': 0, 'freeze': .2, 'space': .1, 'title': .55, 'rule': .15, 'callback': .1, 'cta': 1.0}
 NOCAP = {'title', 'cta'}
 LEAD = {'hook': 0.0}
+_LEAD_DEFAULT = .06
 GLOW = {'hook': SKYBLUE, 'myth': GOLD, 'fail': RED, 'answer': GOLD, 'hook2': GOLD, 'liquid': SKYBLUE, 'freeze': ICE, 'space': GOLD, 'title': SKYBLUE,
         'rule': GOLD, 'callback': ICE, 'cta': SKYBLUE}
 REHOOK = {'myth': 0.0, 'fail': 0.0, 'answer': 0.0, 'hook2': 0.0, 'liquid': 0.0, 'freeze': 0.0, 'space': 0.0, 'title': 0.0, 'rule': 0.0, 'callback': 0.0}
@@ -798,8 +799,8 @@ def timeline():
     vj = json.load(open('voice.json'))
     t = 0; out = []
     for b in vj:
-        lead = LEAD.get(b['id'], .12)
-        D = round((lead + b['dur'] + .35 + EXTRA.get(b['id'], 0)) * FPS) / FPS
+        lead = LEAD.get(b['id'], _LEAD_DEFAULT)
+        D = round((lead + b['dur'] + .12 + EXTRA.get(b['id'], 0)) * FPS) / FPS
         out.append(dict(b, t0=t, D=D, lead=lead)); t += D
     return out
 
