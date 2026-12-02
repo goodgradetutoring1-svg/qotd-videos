@@ -58,4 +58,4 @@ Brandon approved, Dec 1, 2026 (after watching ep008: v1 at 55 s "so slow", v2 at
 - Hex: catalyst character (ep005). Reactions, kinetics, enzymes.
 - Pip: molecule that rolls over the energy hill (ep005). Reactions, energy.
 - Twig: tree that grows from a seed (ep007, `tree()` in ep007 anim.py). Plants, photosynthesis, ecology.
-- Beam: ray of sunlight carrying every color (ep006). Light, color, optics.
+- Beam: ray of sunlight carrying every color (ep006, ep009; `beam()` in ep009 anim.py). Light, color, optics, lenses, refraction.
