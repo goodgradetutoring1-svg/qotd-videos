@@ -9,7 +9,9 @@ sys.argv_ = sys.argv
 import importlib.util
 spec = importlib.util.spec_from_file_location('wp', '/home/claude/fmt/worked_problems_2026-11-30.py')
 
-SHEET = Image.open('/home/claude/sheet/ec-1.png').convert('RGBA')
+import os
+SP = os.environ.get('SHEET_PNG', '')
+SHEET = Image.open(SP).convert('RGBA') if SP and os.path.exists(SP) else None  # only ever the REAL sheet's page 1
 CHAPTER = 'Electricity & Circuits'
 YEL = (255, 236, 120)
 
@@ -44,25 +46,31 @@ def sheet_card(kind, line1, line2):
     else:
         d.text((86, 410), 'Free', font=FN('disp', 'Black', 150), fill=NAVY, anchor='ls')
         d.text((86, 570), 'cheat sheet', font=FN('disp', 'Black', 150), fill=TEAL, anchor='ls')
-        d.text((88, 655), f"{CHAPTER}, on one page", font=FN('disp', 'Bold', 52), fill=NAVY, anchor='ls')
+        d.text((88, 655), f"{CHAPTER}", font=FN('disp', 'Bold', 52), fill=NAVY, anchor='ls')
         d.text((88, 735), 'Link in bio  ·  goodgradetutoring.com', font=FN('inter', 'Bold', 42), fill=RED, anchor='ls')
-    sh = tilted_sheet(760)
-    im.paste(sh, (W - sh.width + 40, 800), sh)
+    if SHEET is not None:
+        sh = tilted_sheet(760); im.paste(sh, (W - sh.width + 40, 800), sh)
+    else:
+        d.rounded_rectangle((90, 900, 990, 1300), 40, fill=NAVY)
+        d.text((540, 1040), 'goodgradetutoring.com', font=FN('disp', 'Black', 64), fill=WHITE, anchor='mm')
+        d.text((540, 1140), 'Resources  ·  free cheat sheets', font=FN('inter', 'SemiBold', 44), fill=(214, 224, 232), anchor='mm')
     return im
 
 def tag(kind):
     f = FN('inter', 'Bold', 40)
     txt = 'Comment SHEET' if kind == 'ig' else 'Free cheat sheet'
     sub = 'for the free cheat sheet' if kind == 'ig' else 'link in bio'
-    thumb = SHEET.resize((84, int(SHEET.height * 84 / SHEET.width)), Image.LANCZOS)
+    thumb = SHEET.resize((84, int(SHEET.height * 84 / SHEET.width)), Image.LANCZOS) if SHEET is not None else None
     tw = max(ImageDraw.Draw(Image.new('RGB', (1, 1))).textlength(txt, font=f), ImageDraw.Draw(Image.new('RGB', (1, 1))).textlength(sub, font=FN('inter', 'SemiBold', 30)))
-    w = int(tw) + 84 + 70; h = 140
+    tx = 128 if thumb is not None else 40
+    w = int(tw) + tx + 40; h = 140
     im = Image.new('RGBA', (w + 20, h + 20), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle((6, 8, w + 6, h + 8), 28, fill=(20, 30, 45, 70))
     d.rounded_rectangle((0, 0, w, h), 28, fill=NAVY)
-    im.paste(thumb.rotate(-6, expand=True, resample=Image.BICUBIC), (18, 14), thumb.rotate(-6, expand=True, resample=Image.BICUBIC))
-    d.text((84 + 44, 30), txt, font=f, fill=YEL if kind == 'ig' else WHITE, anchor='lt')
-    d.text((84 + 44, 82), sub, font=FN('inter', 'SemiBold', 30), fill=(214, 224, 232), anchor='lt')
+    if thumb is not None:
+        r = thumb.rotate(-6, expand=True, resample=Image.BICUBIC); im.paste(r, (18, 14), r)
+    d.text((tx, 30), txt, font=f, fill=YEL if kind == 'ig' else WHITE, anchor='lt')
+    d.text((tx, 82), sub, font=FN('inter', 'SemiBold', 30), fill=(214, 224, 232), anchor='lt')
     return im
 
 G.end_card = lambda kind, l1, l2: sheet_card(kind, l1, l2)
