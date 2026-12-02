@@ -12,11 +12,14 @@ spec = importlib.util.spec_from_file_location('wp', '/home/claude/fmt/worked_pro
 import os
 SP = os.environ.get('SHEET_PNG', '')
 SHEET = Image.open(SP).convert('RGBA') if SP and os.path.exists(SP) else None  # only ever the REAL sheet's page 1
-CHAPTER = 'Electricity & Circuits'
+SP2 = os.environ.get('SHEET_PNG2', '')
+SHEET2 = Image.open(SP2).convert('RGBA') if SP2 and os.path.exists(SP2) else None  # REAL page 2
+CHAPTER = os.environ.get('SHEET_CHAPTER', 'Electricity & Circuits')
 YEL = (255, 236, 120)
 
-def tilted_sheet(width, angle=-4):
-    s = SHEET.resize((width, int(SHEET.height * width / SHEET.width)), Image.LANCZOS)
+def tilted_sheet(width, angle=-4, src=None):
+    src = src or SHEET
+    s = src.resize((width, int(src.height * width / src.width)), Image.LANCZOS)
     bordered = Image.new('RGBA', (s.width + 4, s.height + 4), (205, 210, 216, 255)); bordered.paste(s, (2, 2))
     pad = 60
     sh = Image.new('RGBA', (bordered.width + pad * 2, bordered.height + pad * 2), (0, 0, 0, 0))
@@ -49,7 +52,11 @@ def sheet_card(kind, line1, line2):
         d.text((88, 655), f"{CHAPTER}", font=FN('disp', 'Bold', 52), fill=NAVY, anchor='ls')
         d.text((88, 735), 'Link in bio  ·  goodgradetutoring.com', font=FN('inter', 'Bold', 42), fill=RED, anchor='ls')
     if SHEET is not None:
-        sh = tilted_sheet(760); im.paste(sh, (W - sh.width + 40, 800), sh)
+        if SHEET2 is not None:
+            back = tilted_sheet(600, 7, SHEET2); im.paste(back, (W - back.width + 70, 820), back)
+            front = tilted_sheet(600, -5); im.paste(front, (-10, 900), front)
+        else:
+            sh = tilted_sheet(760); im.paste(sh, (W - sh.width + 40, 800), sh)
     else:
         d.rounded_rectangle((90, 900, 990, 1300), 40, fill=NAVY)
         d.text((540, 1040), 'goodgradetutoring.com', font=FN('disp', 'Black', 64), fill=WHITE, anchor='mm')
