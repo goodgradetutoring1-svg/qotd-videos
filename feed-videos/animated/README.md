@@ -59,3 +59,6 @@ Brandon approved, Dec 1, 2026 (after watching ep008: v1 at 55 s "so slow", v2 at
 - Pip: molecule that rolls over the energy hill (ep005). Reactions, energy.
 - Twig: tree that grows from a seed (ep007, `tree()` in ep007 anim.py). Plants, photosynthesis, ecology.
 - Beam: ray of sunlight carrying every color (ep006, ep009; `beam()` in ep009 anim.py). Light, color, optics, lenses, refraction.
+
+## Dec 2, 2026: fix problems before posting, never wait for Brandon
+Brandon, Dec 2, 2026: "if there is wording issues you need to fix that. You should not be waiting for me to clear it." Before scheduling, re-read every caption, title and on-screen line against the science; if anything is wrong, unclear or even debatable, rewrite it yourself and only then schedule. The report lists what you fixed, never a known issue left for him to clear. If a problem is found after scheduling and the post is still pending, update it in Metricool (updateScheduledPost) yourself. Posts must go out on time at 8 PM; never hold a post for his review.
