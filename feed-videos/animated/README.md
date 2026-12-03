@@ -62,3 +62,9 @@ Brandon approved, Dec 1, 2026 (after watching ep008: v1 at 55 s "so slow", v2 at
 
 ## Dec 2, 2026: fix problems before posting, never wait for Brandon
 Brandon, Dec 2, 2026: "if there is wording issues you need to fix that. You should not be waiting for me to clear it." Before scheduling, re-read every caption, title and on-screen line against the science; if anything is wrong, unclear or even debatable, rewrite it yourself and only then schedule. The report lists what you fixed, never a known issue left for him to clear. If a problem is found after scheduling and the post is still pending, update it in Metricool (updateScheduledPost) yourself. Posts must go out on time at 8 PM; never hold a post for his review.
+
+## Dec 2, 2026: post time and US reach
+Post time from the Project doc social/posting-schedule-and-us-reach.md (animated: 3:30 PM weekdays, 11:00 AM weekends, ET); AP labels for US reach (small on-screen label such as "AP Bio · Unit 7", AP course named in captions and titles, 2–3 US hashtags, never more than 5).
+
+## Dec 3, 2026: big picture first, no named characters, MCAT Tue/Fri, 8-bit Thursdays
+Big picture first: after the hook, 1–2 plain sentences give the map (what the whole topic does, where today's piece fits) with the whole diagram on screen and today's part highlighted; zoom back out at the end. No named characters or faces: science objects are drawn as what they are and called by their real names (the character roster above is retired). MCAT episodes every Tuesday and Friday, model ep010 (Krebs step 3). 8-bit pixel look on Thursdays (Project doc feed-videos/animated/8bit-style.md; first one: ep011).
