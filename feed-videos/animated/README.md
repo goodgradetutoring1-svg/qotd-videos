@@ -68,3 +68,6 @@ Post time from the Project doc social/posting-schedule-and-us-reach.md (animated
 
 ## Dec 3, 2026: big picture first, no named characters, MCAT Tue/Fri, 8-bit Thursdays
 Big picture first: after the hook, 1–2 plain sentences give the map (what the whole topic does, where today's piece fits) with the whole diagram on screen and today's part highlighted; zoom back out at the end. No named characters or faces: science objects are drawn as what they are and called by their real names (the character roster above is retired). MCAT episodes every Tuesday and Friday, model ep010 (Krebs step 3). 8-bit pixel look on Thursdays (Project doc feed-videos/animated/8bit-style.md; first one: ep011).
+
+## Dec 4, 2026: Trend Scout hook rules
+Dec 4, 2026: Trend Scout hook rules approved: myth-bust opener, say the search phrase, exam-rule end card (Project doc feed-videos/animated-series.md). First episode built this way: ep012 (Le Chatelier's principle).
