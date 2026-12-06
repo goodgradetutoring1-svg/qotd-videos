@@ -50,3 +50,13 @@ Each line: date posted | slot | theme | topic. The weekly story task reads this 
 2026-12-03 | Thu 16:15 | consultation | Finals are coming: free 30-minute consultation (book online or text)
 2026-12-04 | Fri 12:15 | question | If 3x + 2 = 17, what is 6x + 4? (SAT-style algebra)
 2026-12-04 | Fri 16:15 | answer | 34 = 2 × 17; trap 5 (that's x, not 6x + 4)
+2026-12-07 | Mon 14:00 | question | A $40 hoodie on sale for $30: percent drop? (SAT-style percent change)
+2026-12-07 | Mon 17:00 | answer | 25% (change ÷ original); trap 33⅓% from dividing by the new price
+2026-12-08 | Tue 14:00 | test-tip | Stuck? Test the answer choices (start in the middle, plug in, adjust)
+2026-12-08 | Tue 17:00 | practice-hub | Practice Hub free demo: 10 free ACT Math questions, no account/card
+2026-12-09 | Wed 14:00 | espanol | Bilingual algebra vocab: variable, coefficient, exponent, inequality, slope
+2026-12-09 | Wed 17:00 | blog | Cómo leer la boleta de calificaciones de su hijo
+2026-12-10 | Thu 14:00 | about | Winter break tutoring (fill gaps before new semester; 1-on-1 online, summaries, English/Spanish)
+2026-12-10 | Thu 17:00 | consultation | Report card got you thinking? Free 30-minute consultation (book online or text)
+2026-12-11 | Fri 14:00 | question | CH4 + 2O2: moles of O2 for 2 mol CH4? (AP Chem-style stoichiometry)
+2026-12-11 | Fri 17:00 | answer | 4 mol (coefficients are mole ratios); trap 2 mol from not scaling
