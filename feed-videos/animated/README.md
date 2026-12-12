@@ -71,3 +71,6 @@ Big picture first: after the hook, 1–2 plain sentences give the map (what the 
 
 ## Dec 4, 2026: Trend Scout hook rules
 Dec 4, 2026: Trend Scout hook rules approved: myth-bust opener, say the search phrase, exam-rule end card (Project doc feed-videos/animated-series.md). First episode built this way: ep012 (Le Chatelier's principle).
+
+## Dec 12, 2026: whole topics only
+Never one step of a pathway; whole topics only (except PDH-level steps); the one-step Krebs series is ended (Brandon, Dec 11 and Dec 12). Every video also ends with the 6.4 s Practice Hub end card (schedule doc section 8; Project doc ads/practice-hub-end-card/README.md).
