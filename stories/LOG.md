@@ -60,3 +60,13 @@ Each line: date posted | slot | theme | topic. The weekly story task reads this 
 2026-12-10 | Thu 17:00 | consultation | Report card got you thinking? Free 30-minute consultation (book online or text)
 2026-12-11 | Fri 14:00 | question | CH4 + 2O2: moles of O2 for 2 mol CH4? (AP Chem-style stoichiometry)
 2026-12-11 | Fri 17:00 | answer | 4 mol (coefficients are mole ratios); trap 2 mol from not scaling
+2026-12-14 | Mon 14:00 | question | If 2^x = 8, what is 2^(x+2)? (SAT-style exponents)
+2026-12-14 | Mon 17:00 | answer | 32 (adding to an exponent multiplies: 8 × 2² = 32); trap 10 from adding 2 to 8
+2026-12-15 | Tue 14:00 | test-tip | Finals + AP: quiz yourself, don't just reread (close notes, recall/work a problem, check gaps)
+2026-12-15 | Tue 17:00 | practice-hub | Practice Hub free demo: 10 free ACT English questions, no account/card
+2026-12-16 | Wed 14:00 | espanol | Bilingual statistics vocab: mean/media, median, mode, range, bar graph
+2026-12-16 | Wed 17:00 | blog | ACT English Punctuation Rules Every Junior Should Know
+2026-12-17 | Thu 14:00 | about | English, Spanish or both (1-on-1 online with our tutors, math + science K–12 to college, summaries)
+2026-12-17 | Thu 17:00 | consultation | SAT or ACT this spring? Free 30-minute consultation (book online or text)
+2026-12-18 | Fri 14:00 | question | DNA is 30% adenine: percent guanine? (AP Bio-style base pairing)
+2026-12-18 | Fri 17:00 | answer | 20% (A = T, G = C; G + C = 40%); trap 30% from pairing G with A
