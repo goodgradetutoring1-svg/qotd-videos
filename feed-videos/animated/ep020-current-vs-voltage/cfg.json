@@ -1,0 +1,9 @@
+{
+  "hub": "Physics",
+  "stem": "A battery drives 0.5 A through one bulb in a single loop. What is the current in the wire leaving the bulb?",
+  "choices": ["0 A", "0.25 A", "0.5 A", "1.0 A"],
+  "correct": 2,
+  "why": "A is wrong: the bulb doesn't use up charge.",
+  "takeaway": "In a single loop, current is the same everywhere. Bulbs use energy.",
+  "cta": "qbank"
+}
