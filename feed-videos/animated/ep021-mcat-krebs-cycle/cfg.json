@@ -1,0 +1,14 @@
+{
+ "hub": "MCAT Bio/Biochem",
+ "stem": "One full turn of the Krebs cycle (per acetyl-CoA) directly makes which products?",
+ "choices": [
+  "3 GTP, 1 NADH, 1 FADH₂",
+  "3 NADH, 1 FADH₂, 1 GTP",
+  "2 NADH, 2 FADH₂, 2 GTP",
+  "3 ATP, 1 NADH, 2 CO₂"
+ ],
+ "correct": 1,
+ "why": "A is wrong: only 1 GTP forms per turn.",
+ "takeaway": "Per turn: 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂. The carriers feed the ETC.",
+ "cta": "qbank"
+}
