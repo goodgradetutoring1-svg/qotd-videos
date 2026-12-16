@@ -1,0 +1,9 @@
+{
+  "hub": "Biology",
+  "stem": "In meiosis I, matching chromosomes from mom and dad trade segments. What is this process called?",
+  "choices": ["Crossing over", "Independent assortment", "Nondisjunction", "Cytokinesis"],
+  "correct": 0,
+  "why": "B is how whole pairs sort, not a swap.",
+  "takeaway": "Crossing over swaps pieces of matching chromosomes.",
+  "cta": "qbank"
+}
