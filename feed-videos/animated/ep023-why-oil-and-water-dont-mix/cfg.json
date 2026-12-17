@@ -1,0 +1,9 @@
+{
+  "hub": "Chemistry",
+  "stem": "Which pair of liquids will most likely mix completely?",
+  "choices": ["Water and ethanol", "Water and hexane", "Water and vegetable oil", "Water and octane"],
+  "correct": 0,
+  "why": "B: hexane is nonpolar, so it forms a layer.",
+  "takeaway": "Like dissolves like: polar mixes with polar, nonpolar with nonpolar.",
+  "cta": "web"
+}
