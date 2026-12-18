@@ -1,0 +1,14 @@
+{
+ "hub": "MCAT Bio/Biochem",
+ "stem": "Glycolysis spends 2 ATP and makes 4 ATP per glucose. What are its net products?",
+ "choices": [
+  "38 ATP, 6 CO₂",
+  "4 ATP, 2 NADH, 2 pyruvate",
+  "2 ATP, 2 NADH, 2 pyruvate",
+  "2 GTP, 2 FADH₂, 2 CO₂"
+ ],
+ "correct": 2,
+ "why": "B is wrong: 2 of the 4 ATP pay back the cost.",
+ "takeaway": "Glycolysis nets 2 ATP + 2 NADH per glucose, in the cytosol.",
+ "cta": "qbank"
+}
