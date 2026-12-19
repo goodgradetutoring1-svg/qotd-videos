@@ -1,0 +1,14 @@
+{
+ "hub": "Physics",
+ "stem": "A cart starts at rest on top of a 20 m hill on a frictionless track. How high can it climb on the next hill?",
+ "choices": [
+  "10 m",
+  "20 m",
+  "30 m",
+  "Any height if fast enough"
+ ],
+ "correct": 1,
+ "why": "C is wrong: energy can't come from nothing.",
+ "takeaway": "No friction: PE + KE stays constant, so a cart never rises above its start.",
+ "cta": "web"
+}
