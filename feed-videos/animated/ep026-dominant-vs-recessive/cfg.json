@@ -1,0 +1,14 @@
+{
+ "hub": "Biology",
+ "stem": "Two parents both have the genotype Aa. What fraction of their children are expected to show the recessive trait?",
+ "choices": [
+  "0",
+  "1/4",
+  "1/2",
+  "3/4"
+ ],
+ "correct": 1,
+ "why": "D is the share showing the dominant trait.",
+ "takeaway": "A recessive trait shows only with two copies (aa). Aa × Aa gives 1/4 aa.",
+ "cta": "qbank"
+}
