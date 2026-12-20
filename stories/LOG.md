@@ -70,3 +70,13 @@ Each line: date posted | slot | theme | topic. The weekly story task reads this 
 2026-12-17 | Thu 17:00 | consultation | SAT or ACT this spring? Free 30-minute consultation (book online or text)
 2026-12-18 | Fri 14:00 | question | DNA is 30% adenine: percent guanine? (AP Bio-style base pairing)
 2026-12-18 | Fri 17:00 | answer | 20% (A = T, G = C; G + C = 40%); trap 30% from pairing G with A
+2026-12-21 | Mon 14:00 | question | Rectangle 3 cm longer than wide, perimeter 26: area? (ACT-style geometry)
+2026-12-21 | Mon 17:00 | answer | 40 cm² (find sides 5 and 8, then multiply); trap 42.25 from treating it as a square
+2026-12-22 | Tue 14:00 | test-tip | SAT + ACT Math: draw it before you solve it (sketch, label numbers, mark the unknown)
+2026-12-22 | Tue 17:00 | practice-hub | Practice Hub free demo: 10 free Algebra I questions, no account/card
+2026-12-23 | Wed 14:00 | espanol | Bilingual chemistry vocab: atom, molecule, element, compound, reaction
+2026-12-23 | Wed 17:00 | blog | ¿Qué es Álgebra 1? Guía para ayudar a su hijo
+2026-12-24 | Thu 14:00 | about | Start the new semester strong (1-on-1 online with our tutors, consultation, English/Spanish, summaries)
+2026-12-24 | Thu 17:00 | consultation | Plan for January now: free 30-minute consultation (book online or text)
+2026-12-25 | Fri 14:00 | question | Mean of 4 numbers is 10, add a 5th, mean 12: the 5th? (SAT-style data/mean)
+2026-12-25 | Fri 17:00 | answer | 20 (mean × count = total: 60 − 40); trap 2 = how much the mean rose
