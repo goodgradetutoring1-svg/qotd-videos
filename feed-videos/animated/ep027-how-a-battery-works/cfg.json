@@ -1,0 +1,9 @@
+{
+ "hub": "Chemistry",
+ "stem": "In a zinc–copper galvanic cell, zinc metal loses electrons. Which statement is correct?",
+ "choices": ["Zinc is the cathode", "Zinc is the anode", "Copper is the anode", "Zinc is reduced"],
+ "correct": 1,
+ "why": "D is backwards. Losing e⁻ is oxidation.",
+ "takeaway": "Oxidation happens at the anode. Reduction happens at the cathode.",
+ "cta": "web"
+}
