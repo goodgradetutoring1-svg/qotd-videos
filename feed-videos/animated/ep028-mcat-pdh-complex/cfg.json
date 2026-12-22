@@ -1,0 +1,14 @@
+{
+ "hub": "MCAT Bio/Biochem",
+ "stem": "Which pair are both products of the pyruvate dehydrogenase complex?",
+ "choices": [
+  "Lactate and NAD⁺",
+  "Citrate and FADH₂",
+  "Acetyl-CoA and NADH",
+  "Oxaloacetate and ATP"
+ ],
+ "correct": 2,
+ "why": "A is wrong: lactate comes from LDH, not PDH.",
+ "takeaway": "PDH: pyruvate → acetyl-CoA + CO₂ + NADH. One-way, in the matrix.",
+ "cta": "qbank"
+}
