@@ -1,0 +1,9 @@
+{
+ "hub": "Physics",
+ "stem": "Two identical eggs fall from the same height. One lands on tile, one on a pillow. What does the pillow change?",
+ "choices": ["It lowers the impulse", "It lengthens the stop", "It raises the momentum", "It raises the force"],
+ "correct": 1,
+ "why": "A is wrong: both stops need the same impulse.",
+ "takeaway": "Same change in momentum over more time means a smaller force.",
+ "cta": "web"
+}
