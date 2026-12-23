@@ -74,3 +74,6 @@ Dec 4, 2026: Trend Scout hook rules approved: myth-bust opener, say the search p
 
 ## Dec 12, 2026: whole topics only
 Never one step of a pathway; whole topics only (except PDH-level steps); the one-step Krebs series is ended (Brandon, Dec 11 and Dec 12). Every video also ends with the 6.4 s Practice Hub end card (schedule doc section 8; Project doc ads/practice-hub-end-card/README.md).
+
+## Dec 22, 2026: why-it-matters-first opening (standard from Dec 23)
+Every episode opens with an everyday moment -> "Here's why" + one-line answer in the same scene -> a bridge question that says the search phrase -> the lesson -> a callback to the opening scene -> CTA. YouTube titles for animated videos are everyday questions Dec 23, 2026 to Jan 4, 2027 (Project doc feed-videos/animated-series.md section 3).
