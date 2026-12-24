@@ -1,0 +1,9 @@
+{
+ "hub": "Biology",
+ "stem": "Body temperature rises above its set point. In a negative feedback loop, what does the response do?",
+ "choices": ["Raises it even higher", "Brings it back down", "Resets the set point", "Shuts off the sensor"],
+ "correct": 1,
+ "why": "A is wrong: that's positive feedback.",
+ "takeaway": "Negative feedback reverses a change; positive amplifies it.",
+ "cta": "qbank"
+}
