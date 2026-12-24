@@ -38,3 +38,8 @@ Brandon, Dec 23, 2026: "I want videos that showcase our practice hub uploaded to
 - Fri Dec 25, 2026 7:30 PM | MENU | mcat-cp 0 | largest atomic radius | K–12. College. SAT, ACT, MCAT. | -5907655243073109294
 - Sat Dec 26, 2026 7:30 PM | TOUR | organic-chemistry 7 | SN2 rate law | Can you get this orgo question? | 8886789853637462736
 - Sun Dec 27, 2026 7:30 PM | MISSED | sat-math 3 | isosceles triangle angle | Don't forget the last step. | -6265166871473536325
+
+- Mon Dec 28, 2026 7:30 PM | TOUR | anatomy-physiology 5 | leaky mitral valve | Taking A&P? Try this one. | 3624097537237338175
+- Tue Dec 29, 2026 7:45 PM | MISSED | calculus-1 3 | derivative of sin(x²) | Calc practice: watch the inside. | -8647299837902041209
+- Wed Dec 30, 2026 7:30 PM | TOUR | act-math 9 | f(g(3)) | A little ACT math practice? | 3264697133546883578
+- Thu Dec 31, 2026 7:45 PM | MISSED | mcat-bb 5 | Hardy-Weinberg carriers | MCAT practice, with mistakes explained. | 3736022940261435968
