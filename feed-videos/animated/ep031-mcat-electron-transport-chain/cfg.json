@@ -1,0 +1,9 @@
+{
+ "hub": "MCAT Bio/Biochem",
+ "stem": "In the electron transport chain, which molecule is the final electron acceptor?",
+ "choices": ["NAD⁺", "Oxygen (O₂)", "ATP synthase", "Coenzyme Q"],
+ "correct": 1,
+ "why": "D is wrong: CoQ only passes electrons along.",
+ "takeaway": "O₂ takes the electrons at complex IV and becomes water.",
+ "cta": "qbank"
+}
