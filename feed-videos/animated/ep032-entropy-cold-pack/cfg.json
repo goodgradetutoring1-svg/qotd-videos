@@ -1,0 +1,9 @@
+{
+ "hub": "Chemistry",
+ "stem": "An instant cold pack soaks up heat (ΔH > 0), yet the salt dissolves on its own. What makes ΔG negative?",
+ "choices": ["A large positive ΔS", "A negative ΔH", "A very low temperature", "ΔS equal to zero"],
+ "correct": 0,
+ "why": "B is wrong: ΔH is positive here.",
+ "takeaway": "If ΔH > 0, ΔG is negative only when TΔS is bigger than ΔH.",
+ "cta": "qbank"
+}
