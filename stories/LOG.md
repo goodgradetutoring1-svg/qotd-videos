@@ -80,3 +80,16 @@ Each line: date posted | slot | theme | topic. The weekly story task reads this 
 2026-12-24 | Thu 17:00 | consultation | Plan for January now: free 30-minute consultation (book online or text)
 2026-12-25 | Fri 14:00 | question | Mean of 4 numbers is 10, add a 5th, mean 12: the 5th? (SAT-style data/mean)
 2026-12-25 | Fri 17:00 | answer | 20 (mean × count = total: 60 − 40); trap 2 = how much the mean rose
+2026-12-28 | Mon 14:00 | question | If x + y = 10 and x − y = 4, what is xy? (SAT-style systems)
+2026-12-28 | Mon 17:00 | answer | 21 (solve: x = 7, y = 3); trap 40 = (x + y)(x − y) = x² − y²
+2026-12-29 | Tue 14:00 | test-tip | Digital SAT Math: let the built-in graphing calculator do the work (graph each side, find the crossing)
+2026-12-29 | Tue 17:00 | promo-5seconds | A: Ice is less dense than water → TRUE (0.92 vs 1.00 g/cm³)
+2026-12-29 | Tue 19:31 | promo-proveit | D: Got uracil right?
+2026-12-30 | Wed 14:00 | espanol | Bilingual physics vocab: force, mass, velocity, acceleration, energy
+2026-12-30 | Wed 17:00 | blog | ¿Qué es el programa ESL en la escuela? Guía para padres
+2026-12-31 | Thu 14:00 | about | How tutoring works in 3 steps (free consultation, live 1-on-1 online with our tutors, session summaries)
+2026-12-31 | Thu 17:00 | promo-momtext | C: New Year's Eve, resolution is algebra ("so what's slope again")
+2026-12-31 | Thu 19:31 | promo-proveit | D: Got log2(8) right?
+2027-01-01 | Fri 14:00 | question | 2 kg cart, 3 → 7 m/s in 2 s: net force? (AP Physics 1-style F = ma)
+2027-01-01 | Fri 17:00 | answer | 4 N (a = 2 m/s², F = ma); trap 14 N from 2 × final speed
+2027-01-02 | Sat 20:31 | promo-proveit | D: Got mitochondria right?

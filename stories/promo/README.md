@@ -30,3 +30,8 @@ Mon and Fri 5:00 PM are the answers to the 2:00 PM questions: never replace them
 - Thu Dec 24, 2026 5:00 PM · C · chemistry, winter break, test on the first day back · -8381053605318800863
 - Thu Dec 24, 2026 7:31 PM · D · Solved 2^x = 32? · -6422506663841347839
 - Sat Dec 26, 2026 8:31 PM · D · Got the newton right? · -2052135049401381676
+- Tue Dec 29, 2026 5:00 PM · A · Ice is less dense than water → TRUE · -2254204453445679591
+- Tue Dec 29, 2026 7:31 PM · D · Got uracil right? · -2626711470167472544
+- Thu Dec 31, 2026 5:00 PM · C · algebra, New Year's Eve, resolution ("so what's slope again") · 6642120751351351577
+- Thu Dec 31, 2026 7:31 PM · D · Got log2(8) right? · 6995795605514305675
+- Sat Jan 2, 2027 8:31 PM · D · Got mitochondria right? · 6680581642701000319
