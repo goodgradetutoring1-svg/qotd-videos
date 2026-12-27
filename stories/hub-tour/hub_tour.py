@@ -104,7 +104,7 @@ def timeline(s, im, pos):
     def scroll(t0, d, y, img): scr.append((t0, t0 + d, min(max(0, im[img].shape[0] - PH), max(0, y))))
     if s.get('menu'):
         states.append((0, 'menu', 'cut')); caps.append((0, s['hook']))
-        ty = top(pos['topic'], 520); d = ty / SPEED + .8; scr.append(('pan', 2.2, 2.2 + d, ty)); t = 2.2 + d + 1.2
+        ty = min(top(pos['topic'], 520), max(0, im['menu'].shape[0] - PH)); d = ty / SPEED + .8; scr.append(('pan', 2.2, 2.2 + d, ty)); t = 2.2 + d + 1.2
         for k, y in pos['secs'].items():      # caption changes when the section reaches the upper part of the screen
             at_ = 2.2 + .4 + max(0, y - 600) / SPEED
             if at_ < 2.2 + d and y <= pos['topic'][1]: caps.append((max(2.4, at_), k))

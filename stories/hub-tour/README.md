@@ -43,3 +43,7 @@ Brandon, Dec 23, 2026: "I want videos that showcase our practice hub uploaded to
 - Tue Dec 29, 2026 7:45 PM | MISSED | calculus-1 3 | derivative of sin(x²) | Calc practice: watch the inside. | -8647299837902041209
 - Wed Dec 30, 2026 7:30 PM | TOUR | act-math 9 | f(g(3)) | A little ACT math practice? | 3264697133546883578
 - Thu Dec 31, 2026 7:45 PM | MISSED | mcat-bb 5 | Hardy-Weinberg carriers | MCAT practice, with mistakes explained. | 3736022940261435968
+
+- Fri Jan 1, 2027 7:30 PM | TOUR | linear-algebra 5 | nullity of a 4x6 rank-3 matrix | New year, new class? Try linear algebra. | -5039382469670059983
+- Sat Jan 2, 2027 7:30 PM | MENU | mcat-ps 0 | Weber's law, 500 g | What can you practice here? | -6235733100934051561
+- Sun Jan 3, 2027 7:30 PM | MISSED | chemistry 3 | Boyle's law, half the volume | Half the volume. What about pressure? | 8641900667129251599
