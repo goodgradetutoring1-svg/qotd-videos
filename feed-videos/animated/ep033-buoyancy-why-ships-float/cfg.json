@@ -1,0 +1,9 @@
+{
+ "hub": "Physics",
+ "stem": "A steel ship floats at rest in a harbor. How does the buoyant force on it compare with the ship's weight?",
+ "choices": ["Equal to its weight", "Greater than its weight", "Less than its weight", "Zero: steel can't float"],
+ "correct": 0,
+ "why": "B is wrong: a bigger push would lift it up.",
+ "takeaway": "A floating object displaces water equal to its own weight.",
+ "cta": "web"
+}
