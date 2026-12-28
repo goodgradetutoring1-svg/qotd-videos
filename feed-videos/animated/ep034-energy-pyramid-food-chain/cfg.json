@@ -1,0 +1,14 @@
+{
+ "hub": "Biology",
+ "stem": "In a grass → zebra → lion food chain, the grass stores 10,000 kJ. About how much reaches the lions?",
+ "choices": [
+  "About 100 kJ",
+  "About 1,000 kJ",
+  "About 5,000 kJ",
+  "All 10,000 kJ"
+ ],
+ "correct": 0,
+ "why": "B is the zebras' share, one level down.",
+ "takeaway": "About 10% of the energy passes up each level; most is lost as heat.",
+ "cta": "qbank"
+}
