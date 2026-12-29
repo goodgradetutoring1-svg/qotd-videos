@@ -1,0 +1,9 @@
+{
+ "hub": "MCAT Bio/Biochem",
+ "stem": "Which change shifts the oxygen–hemoglobin dissociation curve to the right?",
+ "choices": ["Lower CO₂ level", "Higher blood pH", "Higher temperature", "Less 2,3-BPG"],
+ "correct": 2,
+ "why": "B is wrong: a higher pH shifts it left.",
+ "takeaway": "Right shift = lower O₂ affinity, so more O₂ is unloaded.",
+ "cta": "qbank"
+}
