@@ -1,0 +1,14 @@
+{
+ "hub": "Chemistry",
+ "stem": "A sealed balloon is warmed at constant pressure. What happens to the gas particles inside?",
+ "choices": [
+  "They move faster",
+  "They get bigger",
+  "More particles form",
+  "They move slower"
+ ],
+ "correct": 0,
+ "why": "B: particles don't grow. They speed up.",
+ "takeaway": "Higher temperature = faster particles = more pressure or more volume.",
+ "cta": "qbank"
+}
