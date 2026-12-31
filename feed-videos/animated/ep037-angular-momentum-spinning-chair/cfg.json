@@ -1,0 +1,14 @@
+{
+ "hub": "Physics",
+ "stem": "You spin on a chair with weights held out, then pull them in. No outside torque acts. Your spin:",
+ "choices": [
+  "Slows down",
+  "Speeds up",
+  "Stays the same",
+  "Stops"
+ ],
+ "correct": 1,
+ "why": "C is wrong: I drops, so ω has to rise.",
+ "takeaway": "No net torque: L = Iω stays constant. Smaller I means faster ω.",
+ "cta": "web"
+}
