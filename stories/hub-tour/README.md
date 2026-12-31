@@ -47,3 +47,8 @@ Brandon, Dec 23, 2026: "I want videos that showcase our practice hub uploaded to
 - Fri Jan 1, 2027 7:30 PM | TOUR | linear-algebra 5 | nullity of a 4x6 rank-3 matrix | New year, new class? Try linear algebra. | -5039382469670059983
 - Sat Jan 2, 2027 7:30 PM | MENU | mcat-ps 0 | Weber's law, 500 g | What can you practice here? | -6235733100934051561
 - Sun Jan 3, 2027 7:30 PM | MISSED | chemistry 3 | Boyle's law, half the volume | Half the volume. What about pressure? | 8641900667129251599
+
+- Mon Jan 4, 2027 7:30 PM | TOUR | genetics 6 | UAC to UAA, nonsense mutation | Starting genetics? Name this mutation. | -1343577332378285762
+- Tue Jan 5, 2027 7:45 PM | MISSED | statistics 3 | standard error, SD 12, n = 36 | Stats practice. Can you spot the slip? | -7030481120705557571
+- Wed Jan 6, 2027 7:30 PM | TOUR | sat-math 5 | printer rate, 5 minutes | One SAT math question. Ready? | 8104238085244602334
+- Thu Jan 7, 2027 7:45 PM | MISSED | college-physics-1 1 | stone dropped, 3.0 s | Physics 1: how far does the stone fall? | -5724807008700248419
