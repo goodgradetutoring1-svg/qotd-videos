@@ -1,0 +1,14 @@
+{
+ "hub": "MCAT Bio/Biochem",
+ "stem": "During the rising phase of a neuron's action potential, which ion movement happens?",
+ "choices": [
+  "Na⁺ flows into the cell",
+  "K⁺ flows into the cell",
+  "Na⁺ flows out of the cell",
+  "K⁺ flows out of the cell"
+ ],
+ "correct": 0,
+ "why": "D is wrong: K⁺ leaving repolarizes it.",
+ "takeaway": "Na⁺ in depolarizes the membrane. K⁺ out repolarizes it.",
+ "cta": "qbank"
+}
