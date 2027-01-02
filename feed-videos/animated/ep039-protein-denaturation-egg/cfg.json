@@ -1,0 +1,14 @@
+{
+ "hub": "Biology",
+ "stem": "An enzyme is heated until it denatures. What stays the same?",
+ "choices": [
+  "Its amino acid sequence",
+  "Its 3D shape",
+  "Its hydrogen bonds",
+  "Its ability to work"
+ ],
+ "correct": 0,
+ "why": "B: heat unfolds the 3D shape.",
+ "takeaway": "Denaturation: shape and function are lost, the sequence is kept.",
+ "cta": "qbank"
+}
